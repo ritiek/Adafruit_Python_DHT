@@ -83,6 +83,7 @@ def pi_version():
     Raspberry Pi 2 (model B+), Raspberry Pi 3,Raspberry Pi 3 (model B+), Raspberry Pi 4
     or not a Raspberry Pi.
     """
+    return 2    # Pi400
     # Check /proc/cpuinfo for the Hardware field value.
     # 2708 is pi 1
     # 2709 is pi 2
